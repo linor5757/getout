@@ -1,182 +1,299 @@
 [
     {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/giovang.dex",
-        "status": true,
-        "version": 1,
-        "name": "Giờ Vàng",
-        "className": "GioVang",
-        "type": "Sport",
-        "sha256": "636F459858A628C01F93A63D48D19261DE7700B41473AD0E8F88ACCF484148AD"
-    },
-    {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/cola.dex",
         "status": true,
-        "version": 1,
+        "version": 12,
         "name": "CoLa",
         "className": "CoLaTV",
         "type": "Sport",
-        "sha256": "0B9FCFC74D7A68960C171382FFA701E239E672B4BDACA6E69D501A101B5B389E"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/chuoichien.dex",
-        "status": true,
-        "version": 1,
-        "name": "Chuối Chiên",
-        "className": "ChuoiChien",
-        "type": "Sport",
-        "sha256": "225227BE3696872879946D655188CA0CF8F459E81FB98E9D4262D9CB8963DC8B"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/gavang33.dex",
-        "status": true,
-        "version": 1,
-        "name": "Gà Vàng 333",
-        "className": "GaVang333",
-        "type": "Sport",
-        "sha256": "E0490D81A02A3ACBEC90D12539782AC3215C867E82E596900D9264F39A53BEB9"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/biaom.dex",
-        "status": true,
-        "version": 1,
-        "name": "Bia Ôm",
-        "className": "BiaOm",
-        "type": "Sport",
-        "sha256": "757D5D981A55586006FC19797F05AD3E237F730AC7556586D722CCE38291968F"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/changtv.dex",
-        "status": true,
-        "version": 1,
-        "name": "Choáng",
-        "className": "ChangTV",
-        "type": "Sport",
-        "sha256": "9B2AF6DADFEE2132AF903D8A49C5D7A914F297CDEBB6578B01092CFAE6209979"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/gavang24.dex",
-        "status": true,
-        "version": 1,
-        "name": "Gà Vàng 24h",
-        "className": "GaVang24",
-        "type": "Sport",
-        "sha256": "BC0DC0E65FA10C2C584C107CDCCB3533BE1549FEC901FB3BB96BD60122AA0E15"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/khoga.dex",
-        "status": true,
-        "version": 1,
-        "name": "Khô Gà",
-        "className": "KhoGa",
-        "type": "Sport",
-        "sha256": "7A19F3DE629CA4322090CE6C011AAA2E0EACECCE53484D40EAF1B197349AFE5D"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/nembien.dex",
-        "status": true,
-        "version": 1,
-        "name": "Ném Biên",
-        "className": "NemBien",
-        "type": "Sport",
-        "sha256": "9AD16C2F80357BAF77F0DAD87706F11864EAA6C88A0D2DF020B57B00BCE5E6D8"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/phalang.dex",
-        "status": true,
-        "version": 1,
-        "name": "Pha Lang",
-        "className": "PhaLang",
-        "type": "Sport",
-        "sha256": "D83D543EE5E816A5C0CA420F72F1F4B7456844A532CEDFBF1F4C9BD5C91AD48D"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/saoke.dex",
-        "status": true,
-        "version": 1,
-        "name": "SaoKe",
-        "className": "SaoKe",
-        "type": "Sport",
-        "sha256": "723AECDF5B2004635479E09353C9DA2D87BAF52CD6246F663C0205A814AA6CF6"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/s8.dex",
-        "status": true,
-        "version": 1,
-        "name": "S8",
-        "className": "S8TV",
-        "type": "Sport",
-        "sha256": "DE38943B6FAAE06DA33D733B9F57C1093E3F3510CD21248F6C2DF454DF475BEC"
+        "sha256": "75A4CA02F888FC3CAB2E7BE4EE3498CEE24CA0FA2F9DD930B715F9B5AD8C5126"
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/socolive.dex",
         "status": true,
-        "version": 1,
+        "version": 12,
         "name": "SoCoLive",
         "className": "SoCoLive",
         "type": "Sport",
-        "sha256": "E7FDBFEAB667436BFA91576AE4C9F994CA0759F64FEFA0B9ED72F29E4D85DBE5"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/vsc.dex",
-        "status": true,
-        "version": 1,
-        "name": "VSC",
-        "className": "VSC",
-        "type": "Sport",
-        "sha256": "65369794A5412F944FB7BD171383610BECD3E0101E84B3F96B2862BF7857D672"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/xoigac.dex",
-        "status": true,
-        "version": 1,
-        "name": "Xôi Gấc",
-        "className": "XoiGac",
-        "type": "Sport",
-        "sha256": "C7E4DD4F733EAB2B61752BF4D00FF7BC4048DF1D1286B31074E401121ED0AB85"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/xoilac.dex",
-        "status": true,
-        "version": 1,
-        "name": "Xôi Lạc",
-        "className": "XoiLac",
-        "type": "Sport",
-        "sha256": "744D22796FE479207A12ED299B680155F6E4F2CF2E7A5B6A71074F53135B1F55"
+        "sha256": "B38349B6374328112FFA359239C0F2D84E7956A42082729E6D1A88EDCDCF6D01"
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/btv.dex",
         "status": true,
-        "version": 1,
+        "version": 13,
         "name": "BTV",
         "className": "BTV",
         "type": "Sport",
-        "sha256": "72E06E3EA36EAF8881E6B748CB25E9048CE4C82D42B02BCAFAC9DC90CA0D3001"
+        "sha256": "C42898B09C81CE3D1EB12AAE0686BB1E13ADCE83F0E97599EAF9D98868386896"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/changtv.dex",
+        "status": true,
+        "version": 13,
+        "name": "Choáng",
+        "className": "ChangTV",
+        "type": "Sport",
+        "sha256": "B32BC95778294FA5DE6D658BEA4A530378DD6E65695E1A0FEAE7F82D9768070A"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/klive.dex",
+        "status": true,
+        "version": 2,
+        "name": "K-Live",
+        "className": "KLive",
+        "type": "Sport",
+        "sha256": "397C2489D14FCD1CF2C89A79F4080AA2A190F3C751E3D03154EE04A7DD44D8CB"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/biaom.dex",
+        "status": true,
+        "version": 13,
+        "name": "Bia Ôm",
+        "className": "BiaOm",
+        "type": "Sport",
+        "sha256": "466B6096CB0C2CEBE4B679EAAF9B1DE623CE4E981F2C769419F26F95A539E5FA"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/quocte.dex",
+        "status": true,
+        "version": 13,
+        "name": "Quốc Tế",
+        "className": "QuocTe",
+        "type": "Sport",
+        "sha256": "1F2038F47B380336F3BC03C962B4BBFD102ED9D318725896750BFA8BBA5FA26E"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/gavang33.dex",
+        "status": true,
+        "version": 12,
+        "name": "Gà Vàng 333",
+        "className": "GaVang333",
+        "type": "Sport",
+        "sha256": "2384DD037F918D3A2B3516AE78F253ADF5ACC4C7C91631720E15F5A0EC50A216"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/gavang24.dex",
+        "status": true,
+        "version": 16,
+        "name": "Gà Vàng 24h",
+        "className": "GaVang24",
+        "type": "Sport",
+        "sha256": "BAF61FACFD8864BBAA69C407144CABC302739BB01919594B0F08E6398480F5D2"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/khoga.dex",
+        "status": true,
+        "version": 13,
+        "name": "Khô Gà",
+        "className": "KhoGa",
+        "type": "Sport",
+        "sha256": "1BAA7A9EA2233AFD92A3509DE782A16C87E7B01815A14DEF63CB42CA673E77C7"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/nembien.dex",
+        "status": true,
+        "version": 3,
+        "name": "Ném Biên",
+        "className": "NemBien",
+        "type": "Sport",
+        "sha256": "9D407CC2703993574CFBECE9D8749258B1B12E0A8FC244E4A030380A51A29550"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/phalang.dex",
+        "status": true,
+        "version": 13,
+        "name": "Pha Lang",
+        "className": "PhaLang",
+        "type": "Sport",
+        "sha256": "DA30A813BB5E74D6583D5F51D701D1C3D622015C1DAC35A8D12BB5562A818D04"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/saoke.dex",
+        "status": true,
+        "version": 13,
+        "name": "SaoKe",
+        "className": "SaoKe",
+        "type": "Sport",
+        "sha256": "12B63709B5873243B635497E5B6B1E0334D2398509E130F9E92D98006067221F"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/s8.dex",
+        "status": true,
+        "version": 13,
+        "name": "S8",
+        "className": "S8TV",
+        "type": "Sport",
+        "sha256": "F66B1B9D33F6C05DAB14C37F7BE09B1B25B1786F8C55A42C2CBC473862E9F4A4"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/vsc.dex",
+        "status": true,
+        "version": 14,
+        "name": "VSC",
+        "className": "VSC",
+        "type": "Sport",
+        "sha256": "C028940E36BF6C290C02B8234BD7B074445F55AE44E0D2232F6E1C22B6E5CABF"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/xoigac.dex",
+        "status": false,
+        "version": 3,
+        "name": "Xôi Gấc",
+        "className": "XoiGac",
+        "type": "Sport",
+        "sha256": "ACB80559CCF48AA08D2FDF0A523A4558AA77542399D358C30F83064D61B63775"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/antlive.dex",
+        "status": true,
+        "version": 12,
+        "name": "AntLive",
+        "className": "AntLive",
+        "type": "Sport",
+        "sha256": "FE936314F2C10A14342E38DCB0F8F04EAAEC7B71CECA4A4C84FCC723D334684D"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/chuoichien.dex",
+        "status": true,
+        "version": 14,
+        "name": "Chuối Chiên",
+        "className": "ChuoiChien",
+        "type": "Sport",
+        "sha256": "747FCB5D74EBEA206F8CA71CB313A35E6AFF7A61CDD95DBB925EA4E039D6FED3"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/giovang.dex",
+        "status": true,
+        "version": 15,
+        "name": "Giờ Vàng",
+        "className": "GioVang",
+        "type": "Sport",
+        "sha256": "04B40EC538041A18236546A31A89916E2245F409856319C0D5AFA22C590B17E8"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/xoilac.dex",
+        "status": true,
+        "version": 16,
+        "name": "Xôi Lạc",
+        "className": "XoiLac",
+        "type": "Sport",
+        "sha256": "B9305CCC5FEADF239F2BBD7B8673B97DD27433AA8C3819158DB9B40C51610512"
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/review.dex",
         "status": true,
-        "version": 1,
+        "version": 13,
         "name": "Xem Lại",
         "className": "ReView",
         "type": "HighLight",
-        "sha256": "04AA855F9B433401261BC2C12B0D8FD74DCF0202B7AA4B20DAAD557AD2B2BC09"
+        "sha256": "93D209E1DEC4FB080D50D2EB46B313350686D8F969DAF5AC8E5B7CCD6F026EA9"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/review2.dex",
+        "status": true,
+        "version": 12,
+        "name": "Xem Lại - TV",
+        "className": "ReView2",
+        "type": "HighLight",
+        "sha256": "C1A76C8562921029B1FE405A8DD8639BA41B5FEAA309B542F5F226181BD43AA8"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/xemlaixl.dex",
+        "status": true,
+        "version": 1,
+        "name": "Full Match",
+        "className": "XemLaiXL",
+        "type": "HighLight",
+        "sha256": "B709ABEC88929AD1BE233737E893D7385F5DE9F676DD5EA93122ADE30116ECD3"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/highlight.dex",
+        "status": true,
+        "version": 3,
+        "name": "HighLightXL",
+        "className": "HighLightXL",
+        "type": "HighLight",
+        "sha256": "DBC2B2594A2003943F1EAE978B03E3F77985BBB022838311D7C23549EF5E09B5"
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/onplus.dex",
         "status": true,
-        "version": 1,
+        "version": 12,
         "name": "OnPlus",
         "className": "OnPlus",
         "type": "HighLight",
-        "sha256": "7942288960FCF22E51EB29ED57F5FE4777F382FC4774DAE0A8EB033ED734446B"
+        "sha256": "1C6075AEB7BC240656E1782FE58B7CF75EC2A9ABF02C1F62C20055FA4BCEC508"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmkk.dex",
+        "status": true,
+        "version": 1,
+        "name": "KK Phim",
+        "className": "FilmKK",
+        "type": "Movie",
+        "sha256": "2AD422406D7FA6685BB3FED0BF65D9DCD7E709312D7D2490F1C675140B23039C"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmc.dex",
+        "status": true,
+        "version": 1,
+        "name": "Nguồn C",
+        "className": "FilmC",
+        "type": "Movie",
+        "sha256": "F8829C0621C0DF4A9075C85E59D16778AA2CC2732C558F30BE102E26723D76A8"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/film1080.dex",
+        "status": true,
+        "version": 1,
+        "name": "Phim 1080",
+        "className": "Film1080",
+        "type": "Movie",
+        "sha256": "102CBC5C0526BC011603723333F7D4B9B6F412948AA95AF6D46F634470B54A11"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/film20.dex",
+        "status": true,
+        "version": 2,
+        "name": "Xem 20",
+        "className": "Film20",
+        "type": "Movie",
+        "sha256": "A88B728CE24C82C1FC8DEBC88FC2F2AAA92A208F59FF7B53CDBD27AB4A79FC3D"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmchill.dex",
+        "status": true,
+        "version": 1,
+        "name": "Chill Phim",
+        "className": "FilmChill",
+        "type": "Movie",
+        "sha256": "11B41F91E9323CA038BDFA526B45CA593FA99D6B24DC348B1ABCA26E4D0FF9D1"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmblu.dex",
+        "status": true,
+        "version": 1,
+        "name": "BluPhim",
+        "className": "FilmBlu",
+        "type": "Movie",
+        "sha256": "5CA5EDFC004B861A1CAFCE0622CEE90FB47FA002154E600E05E3D506669B556D"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmviet.dex",
+        "status": true,
+        "version": 1,
+        "name": "Phim Viet",
+        "className": "FilmViet",
+        "type": "Movie",
+        "sha256": "546D2A3140CB153B1CD57602BA83468F0C5C362207755387A7DB8ECE921335DB"
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/tvapp.dex",
         "status": true,
-        "version": 1,
+        "version": 13,
         "name": "TVApp",
         "className": "TVApp",
         "type": "TV",
-        "sha256": "F1044E1158BA5BDA8A5FC16D437378DBE1BF906449D371F07BF70EF82B2427BA"
+        "sha256": "2BB403CBC6677902716C3529E6B842CE73001C859FD2F80B72A35B244003F578"
     }
 ]
