@@ -1,6 +1,6 @@
 [
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/cola.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/cola.dex",
         "status": true,
         "version": 12,
         "name": "CoLa",
@@ -9,7 +9,7 @@
         "sha256": "75A4CA02F888FC3CAB2E7BE4EE3498CEE24CA0FA2F9DD930B715F9B5AD8C5126"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/socolive.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/socolive.dex",
         "status": true,
         "version": 12,
         "name": "SoCoLive",
@@ -18,7 +18,7 @@
         "sha256": "B38349B6374328112FFA359239C0F2D84E7956A42082729E6D1A88EDCDCF6D01"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/btv.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/btv.dex",
         "status": true,
         "version": 13,
         "name": "BTV",
@@ -27,7 +27,7 @@
         "sha256": "C42898B09C81CE3D1EB12AAE0686BB1E13ADCE83F0E97599EAF9D98868386896"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/changtv.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/changtv.dex",
         "status": true,
         "version": 13,
         "name": "Choáng",
@@ -36,7 +36,16 @@
         "sha256": "B32BC95778294FA5DE6D658BEA4A530378DD6E65695E1A0FEAE7F82D9768070A"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/biaom.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/klive.dex",
+        "status": true,
+        "version": 2,
+        "name": "K-Live",
+        "className": "KLive",
+        "type": "Sport",
+        "sha256": "397C2489D14FCD1CF2C89A79F4080AA2A190F3C751E3D03154EE04A7DD44D8CB"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/biaom.dex",
         "status": true,
         "version": 13,
         "name": "Bia Ôm",
@@ -45,7 +54,7 @@
         "sha256": "466B6096CB0C2CEBE4B679EAAF9B1DE623CE4E981F2C769419F26F95A539E5FA"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/quocte.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/quocte.dex",
         "status": true,
         "version": 13,
         "name": "Quốc Tế",
@@ -54,7 +63,7 @@
         "sha256": "1F2038F47B380336F3BC03C962B4BBFD102ED9D318725896750BFA8BBA5FA26E"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/gavang33.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/gavang33.dex",
         "status": true,
         "version": 12,
         "name": "Gà Vàng 333",
@@ -63,7 +72,7 @@
         "sha256": "2384DD037F918D3A2B3516AE78F253ADF5ACC4C7C91631720E15F5A0EC50A216"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/gavang24.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/gavang24.dex",
         "status": true,
         "version": 16,
         "name": "Gà Vàng 24h",
@@ -72,25 +81,25 @@
         "sha256": "BAF61FACFD8864BBAA69C407144CABC302739BB01919594B0F08E6398480F5D2"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/khoga.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/khoga.dex",
         "status": true,
-        "version": 13,
+        "version": 4,
         "name": "Khô Gà",
         "className": "KhoGa",
         "type": "Sport",
-        "sha256": "1BAA7A9EA2233AFD92A3509DE782A16C87E7B01815A14DEF63CB42CA673E77C7"
+        "sha256": "2403759479572F41F3D0F93E4C3F7D1652F05B9434C8601E9B0ACEE12F037CDD"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/nembien.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/nembien.dex",
         "status": true,
-        "version": 12,
+        "version": 3,
         "name": "Ném Biên",
         "className": "NemBien",
         "type": "Sport",
-        "sha256": "785C72C5B901F82A25B5B8110159061DD53F87A6A66E7BC4B9DFBA154376ED62"
+        "sha256": "9D407CC2703993574CFBECE9D8749258B1B12E0A8FC244E4A030380A51A29550"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/phalang.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/phalang.dex",
         "status": true,
         "version": 13,
         "name": "Pha Lang",
@@ -99,7 +108,7 @@
         "sha256": "DA30A813BB5E74D6583D5F51D701D1C3D622015C1DAC35A8D12BB5562A818D04"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/saoke.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/saoke.dex",
         "status": true,
         "version": 13,
         "name": "SaoKe",
@@ -108,7 +117,7 @@
         "sha256": "12B63709B5873243B635497E5B6B1E0334D2398509E130F9E92D98006067221F"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/s8.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/s8.dex",
         "status": true,
         "version": 13,
         "name": "S8",
@@ -117,7 +126,7 @@
         "sha256": "F66B1B9D33F6C05DAB14C37F7BE09B1B25B1786F8C55A42C2CBC473862E9F4A4"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/vsc.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/vsc.dex",
         "status": true,
         "version": 14,
         "name": "VSC",
@@ -126,16 +135,16 @@
         "sha256": "C028940E36BF6C290C02B8234BD7B074445F55AE44E0D2232F6E1C22B6E5CABF"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/xoigac.dex",
-        "status": true,
-        "version": 12,
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/xoigac.dex",
+        "status": false,
+        "version": 3,
         "name": "Xôi Gấc",
         "className": "XoiGac",
         "type": "Sport",
         "sha256": "ACB80559CCF48AA08D2FDF0A523A4558AA77542399D358C30F83064D61B63775"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/antlive.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/antlive.dex",
         "status": true,
         "version": 12,
         "name": "AntLive",
@@ -144,7 +153,7 @@
         "sha256": "FE936314F2C10A14342E38DCB0F8F04EAAEC7B71CECA4A4C84FCC723D334684D"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/chuoichien.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/chuoichien.dex",
         "status": true,
         "version": 14,
         "name": "Chuối Chiên",
@@ -153,7 +162,7 @@
         "sha256": "747FCB5D74EBEA206F8CA71CB313A35E6AFF7A61CDD95DBB925EA4E039D6FED3"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/giovang.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/giovang.dex",
         "status": true,
         "version": 15,
         "name": "Giờ Vàng",
@@ -162,7 +171,7 @@
         "sha256": "04B40EC538041A18236546A31A89916E2245F409856319C0D5AFA22C590B17E8"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/xoilac.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/xoilac.dex",
         "status": true,
         "version": 16,
         "name": "Xôi Lạc",
@@ -171,7 +180,7 @@
         "sha256": "B9305CCC5FEADF239F2BBD7B8673B97DD27433AA8C3819158DB9B40C51610512"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/review.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/review.dex",
         "status": true,
         "version": 13,
         "name": "Xem Lại",
@@ -180,7 +189,7 @@
         "sha256": "93D209E1DEC4FB080D50D2EB46B313350686D8F969DAF5AC8E5B7CCD6F026EA9"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/review2.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/review2.dex",
         "status": true,
         "version": 12,
         "name": "Xem Lại - TV",
@@ -189,16 +198,25 @@
         "sha256": "C1A76C8562921029B1FE405A8DD8639BA41B5FEAA309B542F5F226181BD43AA8"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/highlight.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/xemlaixl.dex",
         "status": true,
-        "version": 13,
+        "version": 2,
+        "name": "Full Match",
+        "className": "XemLaiXL",
+        "type": "HighLight",
+        "sha256": "B709ABEC88929AD1BE233737E893D7385F5DE9F676DD5EA93122ADE30116ECD3"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/highlight.dex",
+        "status": true,
+        "version": 3,
         "name": "HighLightXL",
         "className": "HighLightXL",
         "type": "HighLight",
-        "sha256": "74858BFF5562D0BD6F239F5F434A17FD72AD457717946284016DA179C318AF2D"
+        "sha256": "DBC2B2594A2003943F1EAE978B03E3F77985BBB022838311D7C23549EF5E09B5"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/onplus.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/onplus.dex",
         "status": true,
         "version": 12,
         "name": "OnPlus",
@@ -207,7 +225,7 @@
         "sha256": "1C6075AEB7BC240656E1782FE58B7CF75EC2A9ABF02C1F62C20055FA4BCEC508"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmkk.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmkk.dex",
         "status": true,
         "version": 1,
         "name": "KK Phim",
@@ -216,7 +234,7 @@
         "sha256": "2AD422406D7FA6685BB3FED0BF65D9DCD7E709312D7D2490F1C675140B23039C"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmc.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmc.dex",
         "status": true,
         "version": 1,
         "name": "Nguồn C",
@@ -225,16 +243,16 @@
         "sha256": "F8829C0621C0DF4A9075C85E59D16778AA2CC2732C558F30BE102E26723D76A8"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/film1080.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/film1080.dex",
         "status": true,
-        "version": 1,
+        "version": 2,
         "name": "Phim 1080",
         "className": "Film1080",
         "type": "Movie",
-        "sha256": "102CBC5C0526BC011603723333F7D4B9B6F412948AA95AF6D46F634470B54A11"
+        "sha256": "891B3ABDE722407CC6BF3E6E81589AF73AFBC3A5D3DFE9A9EE8B518CA6443C28"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/film20.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/film20.dex",
         "status": true,
         "version": 2,
         "name": "Xem 20",
@@ -243,7 +261,7 @@
         "sha256": "A88B728CE24C82C1FC8DEBC88FC2F2AAA92A208F59FF7B53CDBD27AB4A79FC3D"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmchill.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmchill.dex",
         "status": true,
         "version": 1,
         "name": "Chill Phim",
@@ -252,7 +270,7 @@
         "sha256": "11B41F91E9323CA038BDFA526B45CA593FA99D6B24DC348B1ABCA26E4D0FF9D1"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmblu.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmblu.dex",
         "status": true,
         "version": 1,
         "name": "BluPhim",
@@ -261,7 +279,7 @@
         "sha256": "5CA5EDFC004B861A1CAFCE0622CEE90FB47FA002154E600E05E3D506669B556D"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/filmviet.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmviet.dex",
         "status": true,
         "version": 1,
         "name": "Phim Viet",
@@ -270,7 +288,7 @@
         "sha256": "546D2A3140CB153B1CD57602BA83468F0C5C362207755387A7DB8ECE921335DB"
     },
     {
-        "url": "https://raw.githubusercontent.com/leeshin5757/getout/main/module/v3/tvapp.dex",
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/tvapp.dex",
         "status": true,
         "version": 13,
         "name": "TVApp",
