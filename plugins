@@ -200,11 +200,11 @@
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/xemlaixl.dex",
         "status": true,
-        "version": 2,
-        "name": "Full Match",
+        "version": 3,
+        "name": "Xem Lại XL",
         "className": "XemLaiXL",
         "type": "HighLight",
-        "sha256": "B709ABEC88929AD1BE233737E893D7385F5DE9F676DD5EA93122ADE30116ECD3"
+        "sha256": "02FFC1FD810986A9228A0BA3763D3B4FAED0498E7FA0E007305F3EB42F6F4A1F"
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/highlight.dex",
