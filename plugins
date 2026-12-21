@@ -83,7 +83,7 @@
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/khoga.dex",
         "status": true,
-        "version": 4,
+        "version": 5,
         "name": "Khô Gà",
         "className": "KhoGa",
         "type": "Sport",
