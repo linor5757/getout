@@ -236,11 +236,11 @@
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmc.dex",
         "status": true,
-        "version": 1,
+        "version": 2,
         "name": "Nguồn C",
         "className": "FilmC",
         "type": "Movie",
-        "sha256": "F8829C0621C0DF4A9075C85E59D16778AA2CC2732C558F30BE102E26723D76A8"
+        "sha256": "0C6433F1A95C0536AF89FCD02407F6027DC6AEEDE1DDE5632DFFD1DB6D38658A"
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/film1080.dex",
