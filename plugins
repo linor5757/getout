@@ -1,5 +1,14 @@
 [
     {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/thovang.dex",
+        "status": true,
+        "version": 1,
+        "name": "Thỏ Vàng",
+        "className": "ThoVang",
+        "type": "Sport",
+        "sha256": "5DFF83F21B0E2D3E9E95CADFAF88E64D8A8D466DB7D65632DF3F1EE4A86FF1EB"
+    },
+    {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/cola.dex",
         "status": true,
         "version": 12,
