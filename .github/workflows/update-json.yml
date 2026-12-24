@@ -23,9 +23,18 @@ jobs:
 
           curl \
             -L \
+            -H "User-Agent: okhttp/4.12.0" \
+            "https://freem3u.xyz/api/channels/x_1.0.1/app.json" \
+            -o data/app.json
+
+      - name: Download JSON2
+        run: |
+          curl \
+            -L \
             -H "User-Agent: KienplayerMobile/1.0" \
             "https://pub-5ead3f4154b54b7d8fb7e59d5ce390d1.r2.dev/feed-3ccb7e91b69cd9d3.json" \
-            -o data/app.json
+            -o data/kien.json
+
 
       - name: Download M3U
         run: |
