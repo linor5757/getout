@@ -299,10 +299,10 @@
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/tvapp.dex",
         "status": true,
-        "version": 13,
+        "version": 4,
         "name": "TVApp",
         "className": "TVApp",
         "type": "TV",
-        "sha256": "2BB403CBC6677902716C3529E6B842CE73001C859FD2F80B72A35B244003F578"
+        "sha256": "D4C36274949ACA18A7D3119B89DD8A8AC8A381D8E038D440616156556E5234D1"
     }
 ]
