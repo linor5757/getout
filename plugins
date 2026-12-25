@@ -298,7 +298,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/tvapp.dex",
-        "status": false,
+        "status": true,
         "version": 13,
         "name": "TVApp",
         "className": "TVApp",
