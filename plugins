@@ -297,6 +297,15 @@
         "sha256": "546D2A3140CB153B1CD57602BA83468F0C5C362207755387A7DB8ECE921335DB"
     },
     {
+        "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmhh3d.dex",
+        "status": true,
+        "version": 1,
+        "name": "YanHH3D",
+        "className": "FilmHH3D",
+        "type": "Movie",
+        "sha256": "B6E4626F5FCDA5C2D9692E1BEBD869DF5D9E74E7B1461599795EAB3F81991F4A"
+    },
+    {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/tvapp.dex",
         "status": true,
         "version": 4,
