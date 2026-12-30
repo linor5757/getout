@@ -83,11 +83,11 @@
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/gavang24.dex",
         "status": true,
-        "version": 16,
+        "version": 7,
         "name": "Gà Vàng 24h",
         "className": "GaVang24",
         "type": "Sport",
-        "sha256": "BAF61FACFD8864BBAA69C407144CABC302739BB01919594B0F08E6398480F5D2"
+        "sha256": "524BD051F1930591D1A30441A012F876EB30698D3CE9D72C0213262BC7BE0F14"
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/khoga.dex",
