@@ -263,7 +263,7 @@
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/film20.dex",
         "status": true,
-        "version": 3,
+        "version": 4,
         "name": "Xem 20",
         "className": "Film20",
         "type": "Movie",
