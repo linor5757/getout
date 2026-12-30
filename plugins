@@ -263,11 +263,11 @@
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/film20.dex",
         "status": true,
-        "version": 2,
+        "version": 3,
         "name": "Xem 20",
         "className": "Film20",
         "type": "Movie",
-        "sha256": "A88B728CE24C82C1FC8DEBC88FC2F2AAA92A208F59FF7B53CDBD27AB4A79FC3D"
+        "sha256": "89D3CE1705DD5EB51E9ABE73EF52DDD5157D3954A82F45FEC4E1F247B9A3E190"
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmchill.dex",
