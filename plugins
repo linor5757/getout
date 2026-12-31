@@ -253,7 +253,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/film1080.dex",
-        "status": true,
+        "status": false,
         "version": 2,
         "name": "Phim 1080",
         "className": "Film1080",
@@ -271,7 +271,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/filmchill.dex",
-        "status": true,
+        "status": false,
         "version": 1,
         "name": "Chill Phim",
         "className": "FilmChill",
