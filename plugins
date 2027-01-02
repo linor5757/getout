@@ -46,7 +46,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/klive.dex",
-        "status": true,
+        "status": false,
         "version": 2,
         "name": "K-Live",
         "className": "KLive",
@@ -199,7 +199,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/linor5757/getout/main/module/review2.dex",
-        "status": true,
+        "status": false,
         "version": 12,
         "name": "Xem Lại - TV",
         "className": "ReView2",
